@@ -1,0 +1,50 @@
+/* Estilos da página 404 - Não Encontrada */
+
+/* Container principal da página 404 */
+.not-found {
+  padding: 4rem 0;
+  text-align: center;
+  background-color: #f8fafc; /* Fundo cinzento muito claro */
+  min-height: calc(100vh - 140px); /* Altura mínima descontando navbar e footer */
+  display: flex;
+  align-items: center; /* Centraliza verticalmente o conteúdo */
+}
+
+/* Código de erro 404 em destaque */
+.not-found-content h1 {
+  font-size: 6rem; /* Tamanho extra grande para impacto visual */
+  font-weight: bold;
+  color: #2563eb; /* Azul primário */
+  margin-bottom: 1rem;
+  line-height: 1; /* Remove espaçamento extra entre linhas */
+}
+
+/* Título "Página Não Encontrada" */
+.not-found-content h2 {
+  font-size: 2rem;
+  color: #1e293b; /* Cinzento muito escuro */
+  margin-bottom: 1rem;
+}
+
+/* Mensagem explicativa */
+.not-found-content p {
+  font-size: 1.2rem;
+  color: #64748b; /* Cinzento médio */
+  margin-bottom: 2rem;
+  max-width: 400px; /* Limita a largura para melhor legibilidade */
+  margin-left: auto; /* Centraliza horizontalmente */
+  margin-right: auto;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  /* Reduz o tamanho do código 404 */
+  .not-found-content h1 {
+    font-size: 4rem;
+  }
+  
+  /* Reduz o tamanho do título */
+  .not-found-content h2 {
+    font-size: 1.5rem;
+  }
+}

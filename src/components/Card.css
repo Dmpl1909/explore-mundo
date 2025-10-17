@@ -1,0 +1,39 @@
+/* Estilo do componente Card reutilizável */
+
+/* Container principal do cartão */
+.card {
+  background: white;
+  border-radius: 12px; /* Cantos bem arredondados */
+  padding: 2rem; /* Espaçamento interno generoso */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Sombra suave */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animação suave no hover */
+  border: 1px solid #e2e8f0; /* Borda cinzenta clara */
+}
+
+/* Efeito hover - levanta o cartão e aumenta a sombra */
+.card:hover {
+  transform: translateY(-4px); /* Move o cartão 4px para cima */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Sombra mais pronunciada */
+}
+
+/* Ícone do cartão (emoji ou SVG) */
+.card-icon {
+  font-size: 2.5rem; /* Tamanho grande para destaque */
+  margin-bottom: 1rem;
+  color: #2563eb; /* Azul primário */
+}
+
+/* Título do cartão */
+.card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1e293b; /* Cinzento muito escuro */
+  margin-bottom: 1rem;
+}
+
+/* Descrição do cartão */
+.card-description {
+  color: #64748b; /* Cinzento médio para texto secundário */
+  line-height: 1.6; /* Espaçamento entre linhas para melhor legibilidade */
+}

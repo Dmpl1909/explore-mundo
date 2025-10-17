@@ -1,0 +1,53 @@
+/* Reset global para remover margens e padding padrão dos navegadores */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Inclui padding e border no cálculo da largura/altura */
+}
+
+/* Container principal da aplicação - ocupa toda a altura da viewport */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* Organiza navbar, conteúdo e footer verticalmente */
+}
+
+/* Área do conteúdo principal - expande para ocupar espaço disponível */
+.main-content {
+  flex: 1; /* Permite que o conteúdo principal ocupe o espaço entre navbar e footer */
+}
+
+/* Estilos gerais */
+
+/* Container centralizado com largura máxima e padding lateral */
+.container {
+  max-width: 1200px; /* Largura máxima do conteúdo */
+  margin: 0 auto; /* Centraliza horizontalmente */
+  padding: 0 20px; /* Espaçamento lateral */
+}
+
+/* Estilo padrão para botões da aplicação */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #2563eb; /* Azul primário */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px; /* Cantos arredondados */
+  font-weight: 600;
+  transition: background-color 0.3s ease; /* Animação suave na mudança de cor */
+  border: none;
+  cursor: pointer;
+}
+
+/* Efeito hover nos botões - escurece a cor de fundo */
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px; /* Reduz o padding lateral em ecrãs pequenos */
+  }
+}

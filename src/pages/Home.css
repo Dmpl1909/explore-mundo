@@ -1,0 +1,100 @@
+/* pages/Home.css */
+
+/* Secção hero (principal) da página inicial */
+.hero {
+  position: relative;
+  min-height: 80vh; /* Ocupa 80% da altura da viewport */
+  display: flex;
+  align-items: center; /* Centraliza verticalmente */
+  justify-content: center; /* Centraliza horizontalmente */
+  text-align: center;
+  color: white;
+  overflow: hidden; /* Esconde conteúdo que ultrapasse os limites */
+}
+
+/* Fundo com gradiente da secção hero */
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradiente roxo/azul */
+  z-index: -1; /* Coloca atrás do conteúdo */
+}
+
+/* Camada escura sobreposta ao gradiente para melhorar contraste do texto */
+.hero-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3); /* Sobreposição preta semi-transparente */
+}
+
+/* Container do conteúdo hero */
+.hero-content {
+  max-width: 600px; /* Limita a largura do conteúdo */
+  z-index: 1; /* Coloca à frente do fundo */
+}
+
+/* Container do logótipo no hero */
+.hero-logo {
+  margin-bottom: 1.5rem;
+}
+
+/* Estilo específico para o texto do logótipo no hero */
+.hero-logo .logo-text {
+  color: white !important;
+  font-size: 2.5rem !important;
+}
+
+/* Título principal do hero */
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  line-height: 1.2; /* Espaçamento entre linhas ajustado */
+}
+
+/* Subtítulo/descrição do hero */
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.9; /* Ligeiramente transparente para hierarquia visual */
+}
+
+/* Botão de chamada para ação no hero */
+.btn-hero {
+  background-color: white; /* Fundo branco para contrastar com o gradiente */
+  color: #2563eb; /* Texto azul */
+  font-size: 1.1rem;
+  padding: 15px 30px;
+}
+
+/* Efeito hover no botão hero */
+.btn-hero:hover {
+  background-color: #f1f5f9; /* Cinzento muito claro */
+  transform: translateY(-2px); /* Levanta ligeiramente o botão */
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  /* Reduz o tamanho do título em ecrãs pequenos */
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  /* Reduz o tamanho do subtítulo */
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  /* Reduz o tamanho do logótipo */
+  .hero-logo .logo-text {
+    font-size: 2rem !important;
+  }
+}

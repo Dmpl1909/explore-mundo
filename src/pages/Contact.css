@@ -1,0 +1,411 @@
+/* pages/Contact.css (ATUALIZADO) */
+
+/* Container principal da página de contactos */
+.contact {
+  padding: 4rem 0; /* Espaçamento vertical generoso */
+  background-color: #f8fafc; /* Fundo cinzento muito claro */
+  min-height: calc(100vh - 140px); /* Altura mínima descontando navbar e footer */
+}
+
+/* Cabeçalho da página com título e descrição */
+.contact-header {
+  text-align: center;
+  margin-bottom: 3rem; /* Espaçamento antes do conteúdo principal */
+}
+
+/* Título principal da página */
+.contact-header h1 {
+  font-size: 2.5rem;
+  color: #1e293b; /* Cinzento muito escuro */
+  margin-bottom: 1rem;
+}
+
+/* Parágrafo descritivo do cabeçalho */
+.contact-header p {
+  font-size: 1.1rem;
+  color: #64748b; /* Cinzento médio */
+  max-width: 600px; /* Limita a largura para melhor legibilidade */
+  margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+/* Grelha principal - divide a página em duas colunas (informações e formulário) */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Duas colunas de tamanho igual */
+  gap: 3rem; /* Espaçamento entre colunas */
+  margin-bottom: 4rem; /* Espaço antes da secção de comentários */
+}
+
+/* Coluna das informações de contacto e horários */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.info-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.info-card h2 {
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center; /* Alinha ícone e texto verticalmente */
+  gap: 1rem; /* Espaço entre ícone e detalhes */
+  padding: 0.75rem 0; /* Espaçamento vertical */
+  border-bottom: 1px solid #f1f5f9; /* Linha separadora entre itens */
+}
+
+/* Remove a borda do último item de contacto */
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+/* Ícone emoji de cada contacto */
+.contact-icon {
+  font-size: 1.25rem;
+  width: 40px; /* Largura fixa para alinhar todos os ícones */
+  text-align: center;
+}
+
+/* Container dos detalhes do contacto (tipo e valor) */
+.contact-details {
+  display: flex;
+  flex-direction: column; /* Empilha tipo e valor verticalmente */
+  gap: 0.25rem;
+}
+
+/* Tipo de contacto (ex: "Telefone:", "Email:") */
+.contact-details strong {
+  color: #374151; /* Cinzento escuro */
+  font-size: 0.9rem;
+}
+
+/* Valor do contacto (número, email, morada) */
+.contact-details span {
+  color: #64748b; /* Cinzento médio */
+  font-size: 1rem;
+}
+
+/* Lista de horários de atendimento por dia da semana */
+.horarios-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.horario-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  transition: background-color 0.3s ease;
+}
+
+.horario-item:hover {
+  background-color: #f1f5f9;
+}
+
+.horario-item.fechado {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
+
+.dia {
+  font-weight: 500;
+  color: #374151;
+}
+
+.horario-item.fechado .dia {
+  color: #dc2626;
+}
+
+.horario {
+  font-weight: 600;
+  color: #059669;
+}
+
+.horario-item.fechado .horario {
+  color: #dc2626;
+}
+
+.horario-nota {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #f0f9ff; /* Fundo azul claro */
+  border-radius: 8px;
+  border-left: 4px solid #0ea5e9; /* Barra azul à esquerda para destaque */
+}
+
+/* Texto da nota informativa */
+.horario-nota p {
+  margin: 0;
+  color: #0369a1; /* Azul escuro */
+  font-size: 0.9rem;
+  line-height: 1.4; /* Espaçamento entre linhas */
+}
+
+/* Secção do formulário de contacto */
+.contact-form-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px; /* Cantos arredondados */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  border: 1px solid #e2e8f0; /* Borda cinzenta clara */
+  height: fit-content; /* Ajusta a altura ao conteúdo */
+}
+
+/* Container do formulário */
+.contact-form {
+  display: flex;
+  flex-direction: column; /* Organiza campos verticalmente */
+  gap: 1.5rem; /* Espaçamento entre campos */
+}
+
+/* Grupo de cada campo do formulário (label + input + erro) */
+.form-group {
+  display: flex;
+  flex-direction: column; /* Empilha label, input e mensagem de erro */
+}
+
+/* Etiqueta dos campos do formulário */
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600; /* Negrito */
+  color: #374151; /* Cinzento escuro */
+}
+
+/* Estilos dos campos de input e textarea */
+.form-input,
+.form-textarea {
+  width: 100%; /* Ocupa toda a largura disponível */
+  padding: 0.75rem 1rem;
+  border: 2px solid #d1d5db; /* Borda cinzenta */
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Transições suaves */
+  font-family: inherit; /* Usa a mesma fonte da página */
+}
+
+/* Estado de foco dos campos - muda a cor da borda e adiciona sombra */
+.form-input:focus,
+.form-textarea:focus {
+  outline: none; /* Remove o outline padrão do navegador */
+  border-color: #2563eb; /* Borda azul */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); /* Sombra azul suave */
+}
+
+/* Estado de erro - borda vermelha */
+.form-input.error,
+.form-textarea.error {
+  border-color: #dc2626;
+}
+
+/* Estilo do texto placeholder dos campos */
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #9ca3af; /* Cinzento claro */
+}
+
+/* Mensagem de erro exibida abaixo dos campos inválidos */
+.error-message {
+  display: block;
+  color: #dc2626; /* Texto vermelho */
+  font-size: 0.875rem; /* Texto pequeno */
+  margin-top: 0.25rem;
+}
+
+/* Mensagem de sucesso após envio do formulário */
+.success-message {
+  background-color: #d1fae5; /* Fundo verde claro */
+  color: #065f46; /* Texto verde escuro */
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #a7f3d0; /* Borda verde clara */
+  font-weight: 500;
+}
+
+/* Botão de submissão do formulário */
+.btn-submit {
+  width: 100%; /* Ocupa toda a largura */
+  font-size: 1.1rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center; /* Alinha emoji e texto verticalmente */
+  justify-content: center; /* Centraliza horizontalmente */
+  gap: 0.5rem; /* Espaço entre emoji e texto */
+}
+
+/* Secção de testemunhos/comentários de clientes */
+.comentarios-section {
+  margin-top: 4rem; /* Espaço generoso acima */
+  padding-top: 3rem;
+  border-top: 1px solid #e2e8f0; /* Linha separadora */
+}
+
+/* Título da secção de comentários */
+.comentarios-section h2 {
+  text-align: center;
+  color: #1e293b; /* Cinzento muito escuro */
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+/* Grelha de cartões de comentários - responsiva */
+.comentarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Colunas responsivas */
+  gap: 1.5rem; /* Espaçamento entre cartões */
+}
+
+/* Cartão individual de comentário */
+.comentario-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px; /* Cantos arredondados */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  border: 1px solid #e2e8f0; /* Borda cinzenta clara */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animação no hover */
+}
+
+/* Efeito hover - levanta o cartão e aumenta a sombra */
+.comentario-card:hover {
+  transform: translateY(-2px); /* Move 2px para cima */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Sombra mais pronunciada */
+}
+
+/* Cabeçalho do comentário (avatar, nome, local e estrelas) */
+.comentario-header {
+  display: flex;
+  align-items: flex-start; /* Alinha itens no topo */
+  gap: 1rem; /* Espaçamento entre elementos */
+  margin-bottom: 1rem;
+}
+
+/* Avatar emoji do cliente */
+.avatar {
+  font-size: 2rem;
+  flex-shrink: 0; /* Impede que o avatar encolha */
+}
+
+/* Informações do cliente (nome e local) */
+.comentario-info {
+  flex: 1; /* Ocupa o espaço disponível */
+}
+
+/* Nome do cliente */
+.comentario-info h4 {
+  margin: 0 0 0.25rem 0;
+  color: #1e293b; /* Cinzento muito escuro */
+}
+
+/* Localização do cliente */
+.local {
+  color: #64748b; /* Cinzento médio */
+  font-size: 0.9rem;
+}
+
+/* Container das estrelas de avaliação */
+.rating {
+  display: flex;
+  gap: 0.25rem; /* Espaçamento pequeno entre estrelas */
+}
+
+/* Estrela individual (vazia por padrão) */
+.star {
+  color: #d1d5db; /* Cinzento claro */
+  font-size: 1rem;
+}
+
+/* Estrela preenchida */
+.star.filled {
+  color: #f59e0b; /* Laranja/dourado */
+}
+
+/* Texto do comentário/testemunho */
+.comentario-text {
+  color: #374151; /* Cinzento escuro */
+  line-height: 1.6; /* Espaçamento entre linhas */
+  margin-bottom: 1rem;
+  font-style: italic; /* Itálico para destacar que é uma citação */
+}
+
+/* Data do comentário */
+.comentario-date {
+  color: #9ca3af; /* Cinzento claro */
+  font-size: 0.875rem; /* Texto pequeno */
+  text-align: right; /* Alinhado à direita */
+}
+
+/* Responsividade para diferentes tamanhos de ecrã */
+@media (max-width: 1024px) {
+  .contact-grid {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 2rem 0;
+  }
+  
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .contact-header h1 {
+    font-size: 2rem;
+  }
+  
+  .info-card,
+  .contact-form-section {
+    padding: 1.5rem;
+  }
+  
+  .comentarios-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .horario-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .comentarios-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .info-card h2 {
+    font-size: 1.1rem;
+  }
+}

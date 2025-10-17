@@ -1,0 +1,29 @@
+/* components/Footer.css */
+
+/* Container principal do rodapé */
+.footer {
+  background-color: #1e293b; /* Fundo cinzento escuro (igual à navbar) */
+  color: white;
+  padding: 2rem 0; /* Espaçamento vertical generoso */
+  margin-top: auto; /* Empurra o rodapé para o fundo da página */
+}
+
+/* Conteúdo do rodapé - centralizado verticalmente */
+.footer-content {
+  display: flex;
+  flex-direction: column; /* Organiza logótipo e texto verticalmente */
+  align-items: center; /* Centraliza horizontalmente */
+  gap: 1rem; /* Espaçamento entre logótipo e texto */
+  text-align: center;
+}
+
+/* Garante que o texto do logótipo no rodapé seja branco */
+.footer-content .logo-text {
+  color: white !important;
+}
+
+/* Texto de direitos autorais */
+.footer p {
+  margin: 0;
+  color: #cbd5e1; /* Cinzento claro para contraste suave */
+}

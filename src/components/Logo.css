@@ -1,0 +1,71 @@
+/* components/Logo.css */
+
+/* Container do logótipo - agrupa SVG e texto */
+.logo-container {
+  display: flex;
+  align-items: center; /* Alinha SVG e texto verticalmente */
+  gap: 12px; /* Espaçamento entre SVG e texto */
+  text-decoration: none;
+  color: inherit; /* Herda a cor do contexto pai */
+}
+
+/* SVG do logótipo */
+.logo-svg {
+  flex-shrink: 0; /* Impede que o SVG encolha */
+  transition: transform 0.3s ease; /* Transição suave para rotação */
+}
+
+/* Efeito hover no SVG - roda ligeiramente */
+.logo-container:hover .logo-svg {
+  transform: rotate(15deg);
+}
+
+/* Círculo de fundo do logótipo */
+.logo-circle {
+  transition: fill 0.3s ease; /* Transição suave da cor */
+}
+
+/* Efeito hover no círculo - escurece a cor */
+.logo-container:hover .logo-circle {
+  fill: #1d4ed8;
+}
+
+/* Texto da marca "ExploreMundo" */
+.logo-text {
+  font-weight: 700; /* Negrito */
+  color: #1e293b; /* Cinzento escuro */
+  letter-spacing: -0.5px; /* Aproxima ligeiramente as letras */
+}
+
+/* Tamanho pequeno do logótipo */
+.logo-small {
+  font-size: 1.25rem;
+}
+
+/* Tamanho médio do logótipo */
+.logo-medium {
+  font-size: 1.5rem;
+}
+
+/* Tamanho grande do logótipo */
+.logo-large {
+  font-size: 2rem;
+}
+
+/* Modo escuro para a barra de navegação - texto branco */
+.navbar .logo-text {
+  color: white;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  /* Reduz o tamanho do texto em ecrãs pequenos */
+  .logo-text {
+    font-size: 1.25rem;
+  }
+  
+  /* Reduz o espaçamento entre SVG e texto */
+  .logo-container {
+    gap: 8px;
+  }
+}

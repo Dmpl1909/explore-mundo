@@ -1,0 +1,57 @@
+/* Estilos da página "Sobre" */
+
+/* Container principal da página */
+.about {
+  padding: 4rem 0; /* Espaçamento vertical generoso */
+  background-color: #f8fafc; /* Fundo cinzento muito claro */
+  min-height: calc(100vh - 140px); /* Ocupa altura mínima (descontando navbar e footer) */
+}
+
+/* Cabeçalho da página Sobre */
+.about-header {
+  text-align: center;
+  margin-bottom: 4rem; /* Espaço antes dos cartões */
+}
+
+/* Título principal da página */
+.about-header h1 {
+  font-size: 2.5rem;
+  color: #1e293b; /* Cinzento muito escuro */
+  margin-bottom: 1rem;
+}
+
+/* Parágrafo descritivo do cabeçalho */
+.about-header p {
+  font-size: 1.2rem;
+  color: #64748b; /* Cinzento médio */
+  max-width: 600px; /* Limita a largura para melhor legibilidade */
+  margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+/* Grelha de cartões informativos */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Colunas responsivas */
+  gap: 2rem; /* Espaçamento entre cartões */
+  max-width: 1000px; /* Largura máxima da grelha */
+  margin: 0 auto; /* Centraliza a grelha */
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  /* Reduz o padding em ecrãs pequenos */
+  .about {
+    padding: 2rem 0;
+  }
+  
+  /* Reduz o tamanho do título */
+  .about-header h1 {
+    font-size: 2rem;
+  }
+  
+  /* Em dispositivos móveis, mostra apenas uma coluna */
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem; /* Reduz o espaçamento entre cartões */
+  }
+}

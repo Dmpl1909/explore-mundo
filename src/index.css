@@ -1,0 +1,39 @@
+/* Variáveis globais e configuração da raiz do documento */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; /* Pilha de fontes */
+  line-height: 1.5; /* Espaçamento entre linhas para melhor legibilidade */
+  font-weight: 400; /* Peso da fonte padrão */
+}
+
+/* Estilos base do corpo da página */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh; /* Garante que o body ocupa pelo menos toda a altura da viewport */
+  background-color: #ffffff;
+}
+
+/* Container raiz do React - ocupa toda a altura da viewport */
+#root {
+  min-height: 100vh;
+}
+
+/* Melhorias de acessibilidade para utilizadores com preferência por movimento reduzido */
+/* Respeita as configurações do sistema operativo para reduzir animações */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important; /* Reduz drasticamente a duração das animações */
+    animation-iteration-count: 1 !important; /* Executa animações apenas uma vez */
+    transition-duration: 0.01ms !important; /* Reduz a duração das transições */
+  }
+}
+
+/* Indicador visual de foco para acessibilidade por teclado */
+/* Apresenta um contorno azul quando elementos interativos recebem foco via teclado */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid #2563eb; /* Contorno azul de 2px */
+  outline-offset: 2px; /* Espaçamento entre o elemento e o contorno */
+}
